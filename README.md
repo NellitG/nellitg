@@ -10,7 +10,7 @@
 ### Full-Stack Software Developer | Backend Engineer | AI Enthusiast
 
 <p>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=2EBD85&center=true&vCenter=true&width=650&lines=Building+scalable+web+applications;Turning+ideas+into+working+software;Python+%7C+Django+%7C+React+%7C+Next.js;Exploring+RAG%2C+OAN+%26+AI+Engineering" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=2EBD85&center=true&vCenter=true&width=650&lines=Building+scalable+web+applications;Turning+ideas+into+working+software;Python+%7C+Django+%7C+React+%7C;Exploring+RAG%2C+OAN+%26+AI+Engineering" alt="Typing SVG" />
 </p>
 
 <p>
@@ -35,7 +35,7 @@ I'm a Software Developer passionate about designing, building, and deploying pra
 
 My primary focus is full-stack development, backend architecture, API development, database design, and integrating AI capabilities into modern applications.
 
-- 💻 Building scalable applications using **Python, Django, React, and Next.js**.
+- 💻 Building scalable applications using **Python, Django and React**.
 - ⚙️ Developing RESTful APIs, authentication systems, and database-driven applications.
 - 🗄️ Working with PostgreSQL, MySQL, and SQL Server.
 - 🤖 Exploring Retrieval-Augmented Generation (RAG), AI-powered applications, OAN architectures, and Physics-Informed Neural Networks (PINNs).
@@ -55,7 +55,7 @@ My primary focus is full-stack development, backend architecture, API developmen
 
 ### Frontend Development
 <p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,vue,typescript,javascript,tailwind,html,css" />
+  <img src="https://skillicons.dev/icons?i=react,vue,typescript,javascript,tailwind,html,css" />
 </p>
 
 ### Databases & Infrastructure
@@ -103,7 +103,6 @@ A backend API designed to support health management workflows.
 A web platform connecting job seekers with seasonal employment opportunities.
 
 **Technologies:**
-- Next.js
 - Django
 - PostgreSQL
 - REST APIs
@@ -114,16 +113,16 @@ A web platform connecting job seekers with seasonal employment opportunities.
 <tr>
 <td width="50%">
 
-### 🎓 Victory School Membership Club
+### 🎓 Performance Planning Management System
 
-A membership management application with user management and administrative functionality.
+A system to manage projects and ensure it follows the strategic plan of the organization.
 
 **Technologies:**
 - Django
 - MySQL
 - Tailwind CSS
 
-[View Repository →](https://github.com/NellitG/Victory)
+[View Repository →](https://github.com/NellitG/Planning_performance)
 
 </td>
 <td width="50%">
